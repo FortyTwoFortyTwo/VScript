@@ -31,7 +31,28 @@
 			"FIELD_UINT32"		"37"
 			"FIELD_QANGLE"		"39"
 		}
-		
+
+		"Signatures"
+		{
+			"g_pScriptVM"
+			{
+				"library"	"server"
+				"linux"		"@g_pScriptVM"
+			}
+		}
+
+		"Addresses"
+		{
+			// Address of g_pScriptVM itself, windows has no symbols and falls back to searching through IGameSystem::FrameUpdatePostEntityThink
+			"g_pScriptVM"
+			{
+				"linux"
+				{
+					"signature"	"g_pScriptVM"
+				}
+			}
+		}
+
 		"Offsets"
 		{
 			// All offsets are based on any game with smallest offset numbers, of which a large amount of it is based from sdk2013
